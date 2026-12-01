@@ -1,7 +1,5 @@
 version: STSv1
 mode: enforce
-mx: mxext1.mailbox.org
-mx: mxext2.mailbox.org
-mx: mxext3.mailbox.org
-mx: mxext4.mailbox.org
+mx: mail.anonaddy.me
+mx: mail2.anonaddy.me
 max_age: 604800
