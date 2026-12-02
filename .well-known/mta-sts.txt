@@ -1,5 +1,4 @@
 version: STSv1
 mode: enforce
-mx: mail.anonaddy.me
-mx: mail2.anonaddy.me
+mx: mail.thundermail.com
 max_age: 604800
